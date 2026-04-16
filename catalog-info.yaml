@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: analytics-processor-5216
+  namespace: MendPerformance
+  annotations:
+    github.com/project-slug: MendPerformance/analytics-processor-5216
+spec:
+  type: service
+  lifecycle: unknown
+  owner: mend.io
